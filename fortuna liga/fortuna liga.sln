@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.4.33403.182
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "fortuna liga", "fortuna liga\fortuna liga.csproj", "{EC427B10-8DE9-48A8-8EDC-4218E6F094E5}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Položky řešení", "Položky řešení", "{416E2150-0F60-4C47-8B73-7F99030A5D7E}"
+	ProjectSection(SolutionItems) = preProject
+		..\..\..\OneDrive\Plocha\hraci.csv = ..\..\..\OneDrive\Plocha\hraci.csv
+		fortuna liga\bin\Debug\vysledky.csv = fortuna liga\bin\Debug\vysledky.csv
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{EC427B10-8DE9-48A8-8EDC-4218E6F094E5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EC427B10-8DE9-48A8-8EDC-4218E6F094E5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EC427B10-8DE9-48A8-8EDC-4218E6F094E5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EC427B10-8DE9-48A8-8EDC-4218E6F094E5}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A6503916-F481-4EB0-B45B-11C2439BA4B3}
+	EndGlobalSection
+EndGlobal

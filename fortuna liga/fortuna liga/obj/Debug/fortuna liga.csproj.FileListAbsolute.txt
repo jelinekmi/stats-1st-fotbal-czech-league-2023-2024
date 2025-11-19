@@ -1,0 +1,16 @@
+C:\Users\misaj\source\repos\fortuna liga\fortuna liga\bin\Debug\fortuna liga.exe.config
+C:\Users\misaj\source\repos\fortuna liga\fortuna liga\bin\Debug\fortuna liga.exe
+C:\Users\misaj\source\repos\fortuna liga\fortuna liga\bin\Debug\fortuna liga.pdb
+C:\Users\misaj\source\repos\fortuna liga\fortuna liga\obj\Debug\fortuna liga.csproj.AssemblyReference.cache
+C:\Users\misaj\source\repos\fortuna liga\fortuna liga\obj\Debug\fortuna liga.csproj.SuggestedBindingRedirects.cache
+C:\Users\misaj\source\repos\fortuna liga\fortuna liga\obj\Debug\fortuna_liga.FortunaLiga.resources
+C:\Users\misaj\source\repos\fortuna liga\fortuna liga\obj\Debug\fortuna_liga.Properties.Resources.resources
+C:\Users\misaj\source\repos\fortuna liga\fortuna liga\obj\Debug\fortuna_liga.Tymy.resources
+C:\Users\misaj\source\repos\fortuna liga\fortuna liga\obj\Debug\fortuna liga.csproj.GenerateResource.cache
+C:\Users\misaj\source\repos\fortuna liga\fortuna liga\obj\Debug\fortuna liga.csproj.CoreCompileInputs.cache
+C:\Users\misaj\source\repos\fortuna liga\fortuna liga\obj\Debug\fortuna liga.exe
+C:\Users\misaj\source\repos\fortuna liga\fortuna liga\obj\Debug\fortuna liga.pdb
+C:\Users\misaj\source\repos\fortuna liga\fortuna liga\obj\Debug\fortuna_liga.Vysledky.resources
+C:\Users\misaj\source\repos\fortuna liga\fortuna liga\obj\Debug\fortuna_liga.PridatVysledek.resources
+C:\Users\misaj\source\repos\fortuna liga\fortuna liga\obj\Debug\fortuna_liga.Hraci.resources
+C:\Users\misaj\source\repos\fortuna liga\fortuna liga\obj\Debug\fortuna_liga.PridejHrace.resources
